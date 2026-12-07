@@ -1,0 +1,41 @@
+{
+  "name": "workagent-geo",
+  "version": "1.0.0",
+  "description": "Audit any website's AI Search Readiness (GEO) score, /llms.txt, Schema.org JSON-LD, and GPTBot/PerplexityBot/ClaudeBot permissions from your terminal or CI/CD.",
+  "type": "module",
+  "license": "MIT",
+  "author": "WorkAgent GEO <hello@workagentpro.com>",
+  "homepage": "https://geo.workagentpro.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sylvia-ccc/workagent-geo-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sylvia-ccc/workagent-geo-cli/issues"
+  },
+  "bin": {
+    "workagent-geo": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "geo",
+    "generative-engine-optimization",
+    "llms-txt",
+    "ai-seo",
+    "chatgpt-search",
+    "perplexity",
+    "gptbot",
+    "robots-txt",
+    "json-ld",
+    "audit",
+    "cli",
+    "ci-cd"
+  ]
+}
